@@ -1,0 +1,1 @@
+INSERT INTO admins (email, password) VALUES ('admin@investpro.com', '$2y$10$examplehash');

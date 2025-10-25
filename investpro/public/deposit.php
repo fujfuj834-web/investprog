@@ -1,0 +1,3 @@
+<?php
+// Deposit page
+?>
